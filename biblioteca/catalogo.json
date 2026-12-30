@@ -1,0 +1,601 @@
+{
+  "nota": "Generado con: node src/herramientas/catalogo.ts",
+  "rules": [
+    {
+      "id": "autonomia",
+      "grupo": "base",
+      "para": "Autonomía sin saltar controles"
+    },
+    {
+      "id": "pedidos",
+      "grupo": "base",
+      "para": "Entender el pedido antes de actuar"
+    },
+    {
+      "id": "seguridad",
+      "grupo": "base",
+      "para": "Secretos, protegidos y datos reales"
+    },
+    {
+      "id": "verificar",
+      "grupo": "base",
+      "para": "Verificar de verdad y decir hasta dónde"
+    },
+    {
+      "id": "bitacora",
+      "grupo": "opcionales",
+      "para": "Bitácora humana"
+    },
+    {
+      "id": "cierre-y-commits",
+      "grupo": "opcionales",
+      "para": "Cierre de ronda, commit y publicación"
+    },
+    {
+      "id": "codigo",
+      "grupo": "opcionales",
+      "para": "Código limpio"
+    },
+    {
+      "id": "commits-con-permiso",
+      "grupo": "opcionales",
+      "para": "Git solo cuando se pide"
+    },
+    {
+      "id": "documentar",
+      "grupo": "opcionales",
+      "para": "Documentar cuando ocurre"
+    },
+    {
+      "id": "investigacion",
+      "grupo": "opcionales",
+      "para": "Investigación con evidencia"
+    },
+    {
+      "id": "memoria",
+      "grupo": "opcionales",
+      "para": "Memoria del proyecto"
+    },
+    {
+      "id": "piezas-propias",
+      "grupo": "opcionales",
+      "para": "Piezas propias del proyecto"
+    },
+    {
+      "id": "planes",
+      "grupo": "opcionales",
+      "para": "Planear lo grande"
+    },
+    {
+      "id": "qa",
+      "grupo": "opcionales",
+      "para": "QA por otro"
+    },
+    {
+      "id": "subagentes",
+      "grupo": "opcionales",
+      "para": "Subagentes"
+    },
+    {
+      "id": "varias-maquinas",
+      "grupo": "opcionales",
+      "para": "Seguir en otra sesión u otro equipo"
+    }
+  ],
+  "skills": [
+    {
+      "id": "aclarar-pedido",
+      "para": "Usar cuando un pedido es grande, vago o ambiguo, o se va a ejecutar sin supervisión, y hay que fijar objetivo, fin medible, alcance y restricciones con pocas preguntas; también cuando la persona no sabe cómo explicarlo o la IA entendió otra cosa.",
+      "archivos": [
+        "references/palabras-ambiguas.md",
+        "references/pedido-aclarado.md"
+      ]
+    },
+    {
+      "id": "agente-con-frenos",
+      "para": "Usar cuando se programa un agente de IA que actúa solo y hay que ponerle topes, permisos y una forma de pararlo antes de dejarlo correr. Frases típicas, que no se quede en bucle, cuánto puede gastar, cómo lo detengo.",
+      "archivos": []
+    },
+    {
+      "id": "anclar-gitignore",
+      "para": "Usar cuando un archivo o carpeta nuevo no aparece en git, cuando git ignora algo que no debería, o cuando hay que añadir reglas al .gitignore sin tapar código ni dejar ver secretos. Frases como \"por qué git no ve mi carpeta\", \"ignora logs pero no los de src\", \"añade esto al gitignore\".",
+      "archivos": []
+    },
+    {
+      "id": "arbitrar-planes",
+      "para": "Usar cuando hay dos o más planes, propuestas o enfoques y hay que elegir uno, combinarlos o justificar la decisión, por ejemplo \"compara estas dos propuestas\", \"cuál de los tres planes conviene\", \"mezcla lo bueno de cada uno\", \"decide entre estas opciones\" con criterios explícitos.",
+      "archivos": []
+    },
+    {
+      "id": "auditoria-adversarial",
+      "para": "Usar cuando una conclusión, un diseño o un cambio ya se da por bueno y hay que intentar romperlo antes de aprobarlo, por ejemplo \"a ver si esto aguanta\", \"busca fallos en este diseño\", \"intenta romper esta solución\", \"dime por qué no debería aprobarse\", con contraejemplos reproducidos.",
+      "archivos": []
+    },
+    {
+      "id": "auditoria-integral",
+      "para": "Usar cuando haya que revisar un proyecto entero por áreas sin cambiar nada, por ejemplo \"audita todo el proyecto\", \"haz un repaso general\", \"qué está mal en el sistema\", \"revisión completa de seguridad, calidad y documentación\", con hallazgos ordenados por severidad.",
+      "archivos": []
+    },
+    {
+      "id": "bitacora-humana",
+      "para": "Usar cuando hay que crear, ampliar, cerrar o revisar la bitácora humana del proyecto, o cuando un mensaje con orden, decisión, corrección o autorización debe quedar registrado en el momento.",
+      "archivos": [
+        "references/plantilla-lote.md",
+        "scripts/verificar_bitacora.py"
+      ]
+    },
+    {
+      "id": "cierre-de-ronda",
+      "para": "Usar cuando una tarea o sesión produjo un resultado y toca cerrarla, dejarlo documentado, guardar o subir los cambios y entregar un resumen; o cuando la persona pide opinión, propuesta o plan, o dice haz todo.",
+      "archivos": [
+        "references/plantilla-informe-cierre.md",
+        "scripts/estado_del_remoto.py"
+      ]
+    },
+    {
+      "id": "configurar-hooks-y-permisos-por-herramienta",
+      "para": "Usar cuando hay que poner una garantía mecánica en Claude Code o agy, o llevar permisos y ganchos de una a otra. Frases típicas, que la IA no pueda tocar el .env, cómo bloqueo este comando en agy.",
+      "archivos": []
+    },
+    {
+      "id": "crear-agente-universal",
+      "para": "Usar cuando hay que crear un agente universal nuevo para el kit con el frontmatter estándar (modelo y esfuerzo del ejecutor del perfil vigente, sin lanzar subagentes), solo lectura por defecto y un entregable de formato fijo, o cuando hay que revisar si un agente cumple ese estándar.",
+      "archivos": [
+        "references/plantilla-agente.md"
+      ]
+    },
+    {
+      "id": "crear-estructura-de-proyecto",
+      "para": "Usar cuando se crea un proyecto nuevo y hay que montar sus archivos de la raíz y sus carpetas según el tipo de proyecto, con la memoria, la documentación y las instrucciones para la IA ya preparadas.",
+      "archivos": [
+        "scripts/crear_estructura.py"
+      ]
+    },
+    {
+      "id": "crear-pieza-del-proyecto",
+      "para": "Usar cuando el usuario aprobó convertir algo que se repite en una skill, regla o agente propios del proyecto y hay que escribirla en la carpeta `.claude/` del proyecto con la plantilla, validarla, registrarla en el mapa de áreas y comprobar que se activa.",
+      "archivos": [
+        "references/plantilla-agente-local.md",
+        "references/plantilla-regla-local.md",
+        "references/plantilla-skill-local.md",
+        "scripts/validar_piezas.py"
+      ]
+    },
+    {
+      "id": "crear-prompt-para-ia",
+      "para": "Usar cuando hay que escribir un prompt para que otra IA, otra sesión o un subagente ejecute una tarea sin ver esta conversación, con contexto, objetivo, condición de término, restricciones y formato de entrega.",
+      "archivos": [
+        "references/plantilla-prompt-largo.md",
+        "scripts/validar_prompt.py"
+      ]
+    },
+    {
+      "id": "crear-regla-universal",
+      "para": "Usar cuando hay que crear una regla universal nueva para el kit (o reescribir una existente) con la plantilla estándar, 25 a 70 líneas, enlaces solo a reglas que existen, validada y registrada en el inventario de reglas.",
+      "archivos": [
+        "references/plantilla-regla.md"
+      ]
+    },
+    {
+      "id": "crear-skill",
+      "para": "Usar cuando hay que crear una skill nueva del kit, reescribir o fusionar varias en una y validar el resultado, o cuando un flujo repetido merece convertirse en skill. Para auditar o retirar una que ya existe es revisar-skill.",
+      "archivos": [
+        "references/escritura-limpia.md",
+        "references/plantilla-de-skill.md",
+        "references/recursos.md",
+        "references/rubrica-calidad.md",
+        "scripts/comparar_con_original.py",
+        "scripts/validar_skill.py"
+      ]
+    },
+    {
+      "id": "datos-y-despliegue",
+      "para": "Usar cuando haya que desplegar, migrar, respaldar, purgar o ejecutar algo contra un servidor o datos reales, o escribir un script que lo haga. Frases típicas, sube a producción, corre la migración, limpia la base de datos.",
+      "archivos": []
+    },
+    {
+      "id": "decidir-por-criterios-y-registrar",
+      "para": "Usar cuando el usuario delega una elección o cuando hay que escoger entre opciones técnicas con consecuencias, para comparar con criterios como compatibilidad, escalabilidad y reversibilidad, elegir una, y dejar escrito por qué y cuál fue la segunda opción.",
+      "archivos": [
+        "references/interrogar-un-plan-grande.md",
+        "references/plantilla-decision.md",
+        "scripts/validar_decision.py"
+      ]
+    },
+    {
+      "id": "delegar-a-subagentes",
+      "para": "Usar cuando se va a delegar trabajo a uno o varios subagentes (lectura, búsqueda, auditoría, QA, piezas pequeñas) o cuando vuelve el informe de un subagente y hay que comprobarlo antes de usarlo.",
+      "archivos": [
+        "references/checklist-verificacion.md",
+        "references/plantilla-encargo.md"
+      ]
+    },
+    {
+      "id": "depuracion-sistematica",
+      "para": "Usar cuando algo falla y hay que encontrar la causa antes de arreglar, un error que vuelve, un resultado incorrecto, una prueba roja sin explicación, un arreglo que no funcionó o un fallo que no se reproduce. Palabras típicas, por qué falla, hay un bug, no funciona, depurar, causa raíz.",
+      "archivos": []
+    },
+    {
+      "id": "desarrollo-guiado-por-pruebas",
+      "para": "Usar cuando haya que programar lógica nueva o arreglar un fallo y se quiera escribir primero una prueba que falle por la razón correcta, después el código mínimo que la haga pasar y luego ordenar. Palabras típicas, prueba primero, test antes del código, TDD, que falle primero, regla de negocio.",
+      "archivos": []
+    },
+    {
+      "id": "detectar-piezas-repetidas",
+      "para": "Usar cuando se cierra una ronda o se lee la memoria del proyecto y hay que descubrir qué procesos, fallas o instrucciones se repiten y merecen convertirse en una skill, regla o agente propios del proyecto, o cuando el usuario pregunta qué conviene automatizar o convertir en pieza.",
+      "archivos": [
+        "scripts/buscar_repetidos.py"
+      ]
+    },
+    {
+      "id": "detectar-tests-inestables",
+      "para": "Usar cuando una prueba a veces pasa y a veces falla, cuando el resultado cambia entre ejecuciones o entre equipos, o cuando alguien propone volver a lanzarla sin mirar por qué. Palabras típicas como a veces falla, en mi equipo sí pasa, vuelve a correrla o es intermitente. Confirma repitiendo.",
+      "archivos": []
+    },
+    {
+      "id": "deuda-tecnica",
+      "para": "Usar cuando haya atajos, código que frena los cambios, duplicados o parches provisionales que hay que registrar, priorizar y pagar con datos. Palabras típicas como esto es un parche, cada cambio aquí rompe otra cosa o qué deuda tenemos. Sirve para decidir qué pagar primero y cuánto cuesta una zona difícil de tocar.",
+      "archivos": []
+    },
+    {
+      "id": "diagnosticar-ejecuciones",
+      "para": "Usar cuando un agente de IA terminó mal, tardó demasiado o hizo algo raro y hay que averiguar en qué paso se torció leyendo su registro. Frases típicas, por qué hizo eso, dónde se perdió, revisa la ejecución.",
+      "archivos": []
+    },
+    {
+      "id": "diagramas",
+      "para": "Usar cuando pidan dibujar arquitectura, flujo, secuencia, estados o datos, o un diagrama en Mermaid; frases como \"haz un diagrama\", \"dibuja cómo funciona\", \"muéstrame el flujo\", \"esquema de tablas\" o \"diagrama de estados\". Elige el tipo según la pregunta, incluye el camino de fallo y comprueba contra el código.",
+      "archivos": [
+        "references/ejemplos.md"
+      ]
+    },
+    {
+      "id": "distinguir-repo-privado-y-publico",
+      "para": "Usar cuando se va a hacer commit o push, al cerrar una ronda o antes de subir algo a un remoto, para comprobar si el repositorio es privado o público y aplicar el régimen que corresponde, privado, siempre documentación, memoria, commit y push sin preguntar; público o dudoso.",
+      "archivos": []
+    },
+    {
+      "id": "documentar-desde-el-codigo",
+      "para": "Usar cuando haya que entender y documentar un sistema sin documentación, heredado o escrito por otra persona; frases como \"qué hace este código\", \"reconstruye la documentación\", \"no hay docs\", \"entiende esto antes de tocarlo\" o \"documenta lo que hace el módulo\".",
+      "archivos": []
+    },
+    {
+      "id": "escribir-agentes-por-herramienta",
+      "para": "Usar cuando hay que escribir un agente que funcione en Claude Code y en agy, o llevarlo de una herramienta a otra, y saber qué campos entiende cada una. Frases típicas, pasa este agente a agy, cómo fijo el modelo del subagente.",
+      "archivos": []
+    },
+    {
+      "id": "escribir-mensaje-de-commit",
+      "para": "Usar cuando se va a escribir el mensaje de un commit o la descripción de un pull request, para que sea técnico y directo sobre lo que cambió y no lleve enlaces, correos ni líneas de sesión; también al revisar mensajes ya escritos o al configurar la herramienta para que no los añada.",
+      "archivos": [
+        "scripts/validar_mensaje_commit.py"
+      ]
+    },
+    {
+      "id": "estado-del-proyecto",
+      "para": "Usar cuando se quiere ver de un vistazo cómo está el proyecto (lint, tipos, pruebas y auditoría de dependencias en un tablero pass/fail, más el estado de git), al empezar o cerrar una ronda, antes de un commit o un cierre, o cuando el usuario pregunta cómo va todo o si pasan todas las comprobaciones.",
+      "archivos": [
+        "references/plantilla-estado.json",
+        "scripts/tablero_estado.py"
+      ]
+    },
+    {
+      "id": "evals-de-agentes",
+      "para": "Usar cuando haya que decidir si un agente de IA o un grupo de agentes funciona bien, comparar una versión nueva de un prompt o flujo con la anterior, preparar casos de prueba para un asistente automatizado, o desconfiar de un agente que dice que todo salió bien.",
+      "archivos": []
+    },
+    {
+      "id": "evaluar-proyecto-y-objetivo",
+      "para": "Usar cuando hay que evaluar el estado de un proyecto y si un objetivo concreto encaja con él antes de planear o lanzar un trabajo largo, leer la memoria, los planes abiertos y las mejoras pendientes.",
+      "archivos": [
+        "references/diagnostico.md"
+      ]
+    },
+    {
+      "id": "evitar-texto-de-ia",
+      "para": "Usar cuando haya que revisar un texto para quitar muletillas, relleno y frases genéricas que suenan a máquina, sin cambiar lo que dice. Palabras típicas como suena a robot, quita las muletillas o pule el texto sin cambiar el contenido.",
+      "archivos": []
+    },
+    {
+      "id": "extraer-especificacion",
+      "para": "Usar cuando hay que sacar la especificación de un sistema que ya existe (requisitos comprobables y casos) leyendo código, pantallas o pruebas, con frases como «qué hace esto», «documenta lo que hace», «saca los requisitos», «no hay documentación»; marca lo inferido.",
+      "archivos": []
+    },
+    {
+      "id": "flujo-por-especificacion",
+      "para": "Usar cuando haya que construir una función de peso o que cambia comportamiento y convenga fijar antes qué debe hacer y qué no, con criterios de aceptación comprobables y el visto bueno de la persona. Palabras típicas, especificar antes de programar, qué debe hacer, criterios de aceptación.",
+      "archivos": []
+    },
+    {
+      "id": "flujos-de-trabajo",
+      "para": "Usar cuando el usuario pide un flujo, un paso a paso completo o \"de principio a fin\", o cuando la tarea tiene 4 o más pasos que mezclan responsables (asistente, usuario, servicio externo). Define, guarda y ejecuta un flujo paso a paso.",
+      "archivos": [
+        "references/plantilla-flujo.md"
+      ]
+    },
+    {
+      "id": "frente-a-inyeccion",
+      "para": "Usar cuando un agente de IA lee páginas, archivos, correos o resultados de otros que pueden traer órdenes escondidas, y hay que evitar que las obedezca. Frases típicas, inyección de prompt, texto no confiable, y si la web le dice que borre algo.",
+      "archivos": []
+    },
+    {
+      "id": "gastar-menos-contexto",
+      "para": "Usar cuando las sesiones se llenan pronto, cuestan demasiado o la IA olvida cosas, y hay que reducir lo que se carga sin quitar protecciones. Frases típicas, gasta muchos tokens, el contexto se llena, cada vez responde peor.",
+      "archivos": []
+    },
+    {
+      "id": "guardia-de-documentacion",
+      "para": "Usar cuando cambies código y haya que comprobar que la documentación, los comentarios y los ejemplos siguen siendo ciertos, o cuando alguien diga \"revisa si el README sigue bien\", \"los ejemplos ya no funcionan\", \"la doc está desactualizada\", \"antes de subir comprueba los docs\".",
+      "archivos": []
+    },
+    {
+      "id": "herramientas-para-la-ia",
+      "para": "Usar cuando se diseña una herramienta, orden o servidor MCP que va a usar un modelo, y hay que decidir nombre, parámetros, respuestas y errores para que la use bien. Frases típicas, el modelo no la usa, la llama mal, qué debe devolver.",
+      "archivos": []
+    },
+    {
+      "id": "inicio-de-sesion",
+      "para": "Usar cuando se arranca una sesión de trabajo real en un proyecto (sobre todo si se trabaja desde más de una máquina o herramienta), al migrar de máquina o usuario, o cuando algo \"no cuadra\" con lo que se creía del repo.",
+      "archivos": [
+        "scripts/chequeo_inicio.py"
+      ]
+    },
+    {
+      "id": "instrucciones-por-capas-por-herramienta",
+      "para": "Usar cuando hay que escribir u ordenar las instrucciones que la IA carga siempre, para que sirvan a Claude Code y agy, por capas de carpeta y sin duplicar. Frases típicas, el AGENTS.md y el CLAUDE.md dicen cosas distintas.",
+      "archivos": []
+    },
+    {
+      "id": "investigacion-profunda",
+      "para": "Usar cuando haya que investigar la arquitectura propia del proyecto o repositorios ya clonados en una carpeta de referencia y dar una recomendación con evidencia por archivo y línea, por ejemplo \"cómo funciona este módulo\", \"compara cómo lo hacen estos repos\", \"investiga el código que ya tenemos\".",
+      "archivos": []
+    },
+    {
+      "id": "investigacion-web",
+      "para": "Usar cuando haya que investigar una librería, herramienta, servicio o dato externo antes de usarlo, con preguntas como \"¿esta librería sigue mantenida?\", \"busca cómo se configura X\", \"qué versión mínima exige Y\", \"cuál es el límite de este servicio\" o \"compara dos herramientas antes de elegir\".",
+      "archivos": []
+    },
+    {
+      "id": "leer-la-documentacion-oficial",
+      "para": "Usar cuando vayas a usar una API, una función, una opción de configuración o un formato de archivo que no dominas del todo, o cuando algo falla por un parámetro que no esperabas. Palabras típicas como mira la documentación de esta versión, no sé si este parámetro existe o cómo se usa esta función.",
+      "archivos": []
+    },
+    {
+      "id": "lista-de-protegidos",
+      "para": "Usar cuando hay que definir o actualizar la lista de archivos o módulos protegidos de un proyecto, antes de editar un archivo que podría estar en ella, al pedir permiso para tocar uno, o cuando se descubre que ya se modificó uno sin permiso.",
+      "archivos": [
+        "references/plantilla-protegidos.md"
+      ]
+    },
+    {
+      "id": "logs-estructurados",
+      "para": "Usar cuando haya que añadir registros para diagnosticar un fallo o seguir una operación, por ejemplo \"no sé por qué falla el cobro\", \"añade logs para ver qué pasa\", \"quiero rastrear una petición\", \"los mensajes de error no sirven\", con campos, niveles y sin datos personales.",
+      "archivos": []
+    },
+    {
+      "id": "mapa-de-areas",
+      "para": "Usar cuando hay que crear, actualizar o validar el mapa área a skills, reglas y agentes de un proyecto, o configurar el aviso por hook que recuerda qué invocar al tocar cada área, o cuando se añade una skill, regla o agente nuevo.",
+      "archivos": [
+        "references/plantilla-mapa-areas.json",
+        "scripts/verificar_mapa.py"
+      ]
+    },
+    {
+      "id": "memoria-con-vigencia",
+      "para": "Usar cuando un agente o un proyecto guarda recuerdos entre sesiones y hay que evitar que use datos viejos como si fueran actuales. Frases típicas, se acuerda de algo que ya cambió, cuándo caduca esto, limpia la memoria.",
+      "archivos": []
+    },
+    {
+      "id": "memoria-del-proyecto",
+      "para": "Usar cuando hay que crear, leer, actualizar o podar la memoria durable del proyecto para que otra sesión, máquina o herramienta recupere el estado, las decisiones, las lecciones y las preferencias; al empezar o cerrar una sesión, al tomar una decisión que no debe olvidarse.",
+      "archivos": [
+        "references/plantilla-decisiones.md",
+        "references/plantilla-lecciones.md",
+        "references/plantilla-preferencias.md",
+        "references/plantilla-project-state.md",
+        "references/plantilla-readme-memoria.md",
+        "scripts/verificar_memoria.py"
+      ]
+    },
+    {
+      "id": "metodologia-de-desarrollo",
+      "para": "Usar cuando no sabes qué método seguir para un trabajo de desarrollo o de calidad (depurar, revisar, decidir, documentar, planear o probar) y necesitas la skill adecuada para la situación, con frases como «por dónde empiezo», «qué método sigo», «esto falla y no sé por qué», «qué hago antes de subir».",
+      "archivos": []
+    },
+    {
+      "id": "modo-autonomo-explicito",
+      "para": "Usar cuando el usuario pide trabajar sin preguntar durante un tiempo o para un conjunto de tareas, con límites claros, registro de suposiciones y acciones que siguen necesitando permiso. Palabras típicas como hazlo sin preguntarme, tú decide, déjalo corriendo o no me molestes hasta que termine.",
+      "archivos": []
+    },
+    {
+      "id": "optimizar-rendimiento",
+      "para": "Usar cuando algo va lento o pesa demasiado y hay que mejorarlo, por ejemplo \"la lista tarda mucho\", \"el informe se queda colgado\", \"el instalador pesa demasiado\", \"optimiza esto\", \"por qué es tan lento\", con medición antes y después.",
+      "archivos": []
+    },
+    {
+      "id": "organizar-docs",
+      "para": "Usar cuando hay que crear u ordenar la carpeta docs/ de un proyecto, decidir si un documento es vigente o foto fechada, archivar documentación obsoleta, montar el índice raíz con la próxima auditoría, o registrar una falla y llevar la tabla de fallas recurrentes.",
+      "archivos": [
+        "references/foto-previa-y-ciclo-de-hallazgos.md",
+        "references/plantilla-fallas-recurrentes.md",
+        "references/plantilla-indice-docs.md",
+        "scripts/verificar_docs.py"
+      ]
+    },
+    {
+      "id": "patrones-de-orquestacion",
+      "para": "Usar cuando hay que repartir el trabajo entre varios agentes en paralelo y se diseña una tarea nueva de un orquestador multi-agente, al escalar de una tarea secuencial a varias, o al decidir cómo debe fallar y reintentar un subagente.",
+      "archivos": []
+    },
+    {
+      "id": "plan-con-casillas",
+      "para": "Usar cuando una tarea mediana o grande necesita un plan escrito con fases, metas y casillas antes de construir, o cuando hay que actualizar, fichar o cerrar un plan existente.",
+      "archivos": [
+        "references/plantilla-plan.md",
+        "scripts/validar_plan.py"
+      ]
+    },
+    {
+      "id": "plantillas-de-documentacion",
+      "para": "Usar cuando haya que escribir un documento y no se sabe qué apartados lleva, presentación del proyecto, guía de uso, decisión técnica, guía de operación, registro de cambios o comentarios en el código. Frases como \"¿qué documento hace falta?\", \"plantilla de decisión\", \"escribe el README\" o \"guía para operar esto\".",
+      "archivos": [
+        "references/plantillas.md"
+      ]
+    },
+    {
+      "id": "preparar-goal",
+      "para": "Usar cuando el usuario quiere que la IA trabaje sola hasta terminar una tarea y hay que prepararlo antes, evaluar el proyecto y sus pendientes, aclarar el pedido, crear el plan, redactar el prompt, guardarlo en docs/goal y entregar el comando listo para pegar; prepara pero no ejecuta el objetivo.",
+      "archivos": [
+        "references/herramientas.md"
+      ]
+    },
+    {
+      "id": "prueba-de-regresion-contrafactual",
+      "para": "Usar cuando haya que demostrar que una prueba de regresión detecta de verdad un fallo, quitar temporalmente el arreglo o reintroducir el defecto, verla fallar, restaurar y verla pasar, sin perder cambios sin guardar. Palabras típicas, la prueba sirve, siempre pasa, contraprueba.",
+      "archivos": []
+    },
+    {
+      "id": "pruebas-y-qa",
+      "para": "Usar cuando hay que decidir qué probar y cuánto, o si un cambio está listo para entregar, con frases como «qué tengo que probar», «cuántas pruebas hacen falta», «esto está para entregar», «qué riesgo queda»; sirve en cualquier lenguaje.",
+      "archivos": []
+    },
+    {
+      "id": "qa-bugs-y-triage",
+      "para": "Usar cuando hay que escribir un informe de fallo reproducible, clasificarlo por severidad y prioridad, o seguirlo hasta comprobar el arreglo, con frases como «esto falla», «reporta este bug», «qué prioridad le damos», «ya está arreglado», «no me sale igual».",
+      "archivos": []
+    },
+    {
+      "id": "qa-exploratorio-y-simulador",
+      "para": "Usar cuando hay que probar una aplicación web, de escritorio o un simulador de móvil como lo haría una persona, con misiones, matriz de estados y evidencia, con frases como «pruébala como usuario», «recórrela entera», «busca lo que se rompe», «prueba en el móvil».",
+      "archivos": []
+    },
+    {
+      "id": "qa-plan-y-casos",
+      "para": "Usar cuando hay que preparar un plan de pruebas o una lista de casos con datos, pasos y resultado esperado para una función, pantalla o entrega, con frases como «haz los casos de prueba», «qué casos faltan», «plan de pruebas», «con qué datos pruebo».",
+      "archivos": []
+    },
+    {
+      "id": "reencuadrar-un-bloqueo",
+      "para": "Usar cuando todos los intentos fallan o un requisito parece imposible y hay que cambiar la pregunta, por ejemplo \"no hay manera de que funcione\", \"llevo horas con este error\", \"esto no se puede hacer\", \"prueba otra forma\", con supuestos, restricciones reales y otra ruta.",
+      "archivos": []
+    },
+    {
+      "id": "relevo-sin-perdidas",
+      "para": "Usar cuando otra sesión, otra persona u otra IA va a continuar el trabajo, o el contexto está a punto de llenarse, y hay que dejarlo de modo que no se repita ni se pierda nada. Frases típicas, sigo mañana, pásalo a otra sesión.",
+      "archivos": []
+    },
+    {
+      "id": "respetar-limite-de-uso",
+      "para": "Usar cuando haya un límite de cuota, consumo, tiempo o presupuesto de uso que puede acabarse a mitad del trabajo y haga falta planear por tramos, dejar puntos de retoma y parar antes de agotarlo. Palabras típicas como se me acaba la cuota, hasta cuándo llega el límite, no quiero quedarme a medias o cuánto nos queda.",
+      "archivos": []
+    },
+    {
+      "id": "retrospectiva",
+      "para": "Usar cuando termine una etapa, entrega o proyecto y se quiera sacar de hechos qué funcionó, qué no y qué cambiar, con pocas acciones y un responsable. Palabras típicas como hagamos la retrospectiva, qué aprendimos o cómo salió la etapa. Sirve para cerrar con lecciones útiles en lugar de una charla de opiniones.",
+      "archivos": []
+    },
+    {
+      "id": "revisar-alcance",
+      "para": "Usar cuando haya que comparar lo entregado o un plan con lo que se pidió, para saber si sobra trabajo, falta trabajo o se cambió algo sin decirlo. Palabras típicas como revisa si hice lo que pedí, se me fue de las manos o creo que falta algo.",
+      "archivos": []
+    },
+    {
+      "id": "revisar-skill",
+      "para": "Usar cuando haya que auditar una skill existente antes de conservarla, retirarla, fusionarla o adoptarla de fuera, con preguntas como \"¿esta skill sirve?\", \"revisa si se activa con lo que pide la gente\", \"hay dos skills que hacen lo mismo\".",
+      "archivos": []
+    },
+    {
+      "id": "revision-tecnica",
+      "para": "Usar cuando hay que revisar un cambio, un diff, un pull request o un diseño antes de aceptarlo, con frases como «revisa esto», «qué riesgos tiene», «se puede revertir», «está bien hecho»; cubre corrección, riesgos, pruebas y reversión, con hallazgos por severidad y un veredicto.",
+      "archivos": []
+    },
+    {
+      "id": "segunda-opinion",
+      "para": "Usar cuando una decisión o un resultado importante conviene que lo revise alguien que no lo hizo, sin contagiarle la conclusión propia. Frases típicas, pide otra opinión, que lo revise otro, estás seguro de esto.",
+      "archivos": []
+    },
+    {
+      "id": "seguridad-secretos",
+      "para": "Usar cuando algo está a punto de subirse a un repositorio o compartirse (antes de commit o push), o cuando una clave, contraseña o token se ha filtrado, con frases como «¿puedo subir esto?», «he pegado una clave», «¿hay secretos aquí?», «se filtró un token», «limpia el historial».",
+      "archivos": [
+        "scripts/escanear_secretos.py"
+      ]
+    },
+    {
+      "id": "validar-markdown",
+      "para": "Usar cuando haya que entregar o revisar un documento Markdown antes de darlo por bueno; frases como \"revisa que no haya enlaces rotos\", \"la tabla se ve mal\", \"comprueba las anclas\", \"¿se dibuja el diagrama?\" o \"valida el documento\". Comprueba enlaces, anclas, tablas, bloques de código, títulos y diagramas Mermaid.",
+      "archivos": []
+    },
+    {
+      "id": "vigilar-agente",
+      "para": "Usar cuando un agente o una tarea larga corre sin supervisión y hay que decidir si sigue, si se atasca, si se desvía del encargo o si conviene intervenir o parar. Palabras típicas como cómo va el agente, lleva mucho sin avanzar, se está repitiendo o para esto si no avanza.",
+      "archivos": []
+    }
+  ],
+  "agents": [
+    {
+      "id": "analisis",
+      "para": "Usar cuando haya que investigar, analizar o mapear el código propio y su documentación sin editar nada (dónde vive algo, qué falta en un área, código real frente a documentación) y no exista un rol más específico. Solo lectura."
+    },
+    {
+      "id": "arquitecto",
+      "para": "Usar cuando haya que decidir cómo estructurar algo (módulos, datos, integración, migración) o antes de un cambio que cruza varios archivos: lee el código real y devuelve dos o tres alternativas con coste, riesgo y reversibilidad, y recomienda una sin aplicarla. Solo lectura."
+    },
+    {
+      "id": "auditoria",
+      "para": "Usar cuando haya que auditar o verificar sin editar: afirmaciones de otros agentes, de la documentación o de un informe contra el código real, un diff o módulo acotado y, antes de desplegar algo que toque dinero, permisos o datos de clientes o al añadir una integración externa, lo que se filtra sin que nadie lo note (secretos, endpoints sin autenticación, entradas sin validar, dependencias vulnerables). Solo lectura."
+    },
+    {
+      "id": "correccion",
+      "para": "Usar cuando el hilo principal entrega un arreglo ya especificado (archivo exacto, qué cambiar, patrón y prueba esperada) sobre código no crítico. No diseña ni decide arquitectura."
+    },
+    {
+      "id": "depuracion",
+      "para": "Usar cuando hay un bug puntual con síntoma real (error, traceback, log, comportamiento observado) y hace falta la causa raíz y el arreglo propuesto sin aplicarlo. La edición la hace `correccion` o el hilo principal."
+    },
+    {
+      "id": "docs-maintainer",
+      "para": "Usar cuando haya que cerrar tareas, registrar decisiones, QA o auditorías, actualizar la bitácora, la memoria o documentos vigentes sin tocar código. Solo escribe en las rutas de documentación que indique el hilo principal."
+    },
+    {
+      "id": "experimentos",
+      "para": "Usar cuando se quiera probar una integración, API externa, IA, scraping, herramienta MCP o idea nueva («probemos», «experimento», «integrar X») antes de que entre al sistema, dentro de una carpeta de laboratorio. No toca el resto del sistema ni opera sobre producción."
+    },
+    {
+      "id": "generacion",
+      "para": "Usar cuando haya que crear archivos NUEVOS a partir de una especificación del hilo principal (documentación, fichas, casos de prueba, datos ficticios, plantillas) sin modificar código existente."
+    },
+    {
+      "id": "investigador",
+      "para": "Usar cuando haya que investigar cómo se hace algo, comparar alternativas o validar un dato externo con fuentes (repos de referencia, documentación oficial, web) y devolver un informe con citas. No edita el proyecto e indica lo que no pudo verificar."
+    },
+    {
+      "id": "optimizador",
+      "para": "Usar cuando algo esté lento, gaste mucha memoria o se pida hacerlo más rápido y haya algo medible: mide con comandos que no modifican el proyecto, localiza el cuello de botella real y propone cambios con la ganancia esperada sin aplicarlos. Solo lectura."
+    },
+    {
+      "id": "planificador",
+      "para": "Usar cuando un pedido abarque tres o más archivos, varias metas o más de una sesión, o se pida «haz un plan»: lo convierte en un plan con fases, metas y casillas (skill plan-con-casillas), lo valida y lo devuelve para luz verde. No ejecuta el plan."
+    },
+    {
+      "id": "qa-adversarial",
+      "para": "Usar cuando se quiera intentar romper el sistema a propósito (valores imposibles, texto hostil, estados ilegales, concurrencia), tras cambios en dinero, permisos o datos, o antes de entregar. Busca bajo qué condiciones deja de funcionar; nunca corrige."
+    },
+    {
+      "id": "qa-explorador",
+      "para": "Usar cuando haga falta un tester exploratorio que use el sistema real (navegador, terminal o app) como una persona, con una misión y un tiempo acotado, sin haber leído el código; reporta hallazgos con evidencia y nunca corrige."
+    },
+    {
+      "id": "qa-regresion",
+      "para": "Usar cuando haya que confirmar que lo que ya funcionaba sigue funcionando: batería repetible de humo y regresión con valores esperados independientes, antes de cerrar una tarea o tras un cambio transversal; detecta pruebas inestables y nunca corrige."
+    },
+    {
+      "id": "qa",
+      "para": "Usar al terminar cualquier cambio que llegue al usuario o cuando se pida «haz QA» o «prueba esto»: QA independiente con evidencia reproducible que ejecuta el sistema real como lo usaría una persona (camino feliz, estados de la interfaz, datos guardados). Nunca arregla código."
+    },
+    {
+      "id": "revisor",
+      "para": "Usar al cerrar una tanda de cambios, antes de desplegar o ante «¿está listo?»: puerta de control que comprueba la cadena de capas, que las pruebas puedan fallar, que el entorno de prueba sea el real, que los cambios se puedan revertir y que no se tocaron archivos protegidos. Solo lectura."
+    }
+  ]
+}

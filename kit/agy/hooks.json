@@ -1,0 +1,30 @@
+{
+  "hlry": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "hlry gancho-agy-orden",
+        "timeout": 600
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": ".*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "hlry gancho-agy-guardia",
+            "timeout": 60
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "hlry gancho-agy",
+        "timeout": 600
+      }
+    ]
+  }
+}

@@ -1,0 +1,2 @@
+{"objetivo":"Probar hlry con una tarea mínima","limites":{"intentos":2,"minutosPorTurno":4,"horasTotales":0.2},
+ "goals":[{"id":"G1","titulo":"Función suma","tareas":[{"id":"T1","titulo":"Crear suma.js","instruccion":"Crea suma.js en esta carpeta: un módulo CommonJS que exporta una función que suma dos números. No crees otros archivos.","comprobacion":[{"cmd":["node","--test","suma.test.js"]}],"protege":["suma.test.js"]}]}]}

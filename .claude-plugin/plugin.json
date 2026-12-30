@@ -1,0 +1,28 @@
+{
+  "name": "hlry",
+  "version": "0.26.2",
+  "description": "Panel del sistema hlry y skill para preparar planes que el supervisor puede comprobar",
+  "types": "./plugin/types/index.d.ts",
+  "author": {
+    "name": "hlry"
+  },
+  "license": "MIT",
+  "skills": [
+    "./kit/piezas/skills/"
+  ],
+  "agents": [
+    "./kit/piezas/agents/investigador.md",
+    "./kit/piezas/agents/revisor-de-contenido.md",
+    "./kit/piezas/agents/revisor-de-plan.md",
+    "./kit/piezas/agents/verificador.md"
+  ],
+  "hooks": "./plugin/hooks/hooks.json",
+  "mcpServers": {
+    "hlry": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/src/mcp/servidor.ts"
+      ]
+    }
+  }
+}

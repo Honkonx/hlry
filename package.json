@@ -1,0 +1,21 @@
+{
+  "name": "hlry",
+  "version": "0.26.2",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "bin": {
+    "hlry": "src/cli/hlry.ts"
+  },
+  "scripts": {
+    "instalar": "node instalar.ts --plugin",
+    "test": "node --test \"tests/**/*.test.ts\""
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "typescript": "^7.1.2"
+  }
+}

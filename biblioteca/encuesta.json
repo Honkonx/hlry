@@ -1,0 +1,579 @@
+{
+  "nota": "hlry pregunta lo que no puede deducir de los archivos. \"siempre\" va en todo proyecto; lo demás, según la respuesta. La primera opción es la recomendada. \"extra\" solo entra al elegir todo lo relacionado; \"ayudantes\" son agentes. Lo que hlry ya trae (depurar, probar) queda en \"extra\".",
+  "siempre": {
+    "reglas": [
+      "pedidos",
+      "verificar",
+      "seguridad",
+      "autonomia"
+    ],
+    "skills": [
+      "aclarar-pedido"
+    ],
+    "extra": {
+      "skills": [
+        "depuracion-sistematica",
+        "decidir-por-criterios-y-registrar",
+        "reencuadrar-un-bloqueo"
+      ]
+    }
+  },
+  "preguntas": [
+    {
+      "id": "estado",
+      "pregunta": "¿Proyecto nuevo o ya empezado?",
+      "opciones": [
+        {
+          "texto": "Nuevo",
+          "reglas": [],
+          "skills": [
+            "crear-estructura-de-proyecto"
+          ]
+        },
+        {
+          "texto": "Ya empezado",
+          "reglas": [],
+          "skills": [],
+          "extra": {
+            "skills": [
+              "flujo-por-especificacion",
+              "metodologia-de-desarrollo",
+              "estado-del-proyecto",
+              "logs-estructurados",
+              "optimizar-rendimiento",
+              "investigacion-web",
+              "investigacion-profunda",
+              "documentar-desde-el-codigo",
+              "evaluar-proyecto-y-objetivo",
+              "extraer-especificacion"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tipo",
+      "pregunta": "¿Qué es?",
+      "opciones": [
+        {
+          "texto": "Programa o web",
+          "reglas": [
+            "codigo"
+          ],
+          "skills": [
+            "pruebas-y-qa",
+            "revision-tecnica"
+          ],
+          "extra": {
+            "skills": [
+              "desarrollo-guiado-por-pruebas",
+              "flujo-por-especificacion",
+              "metodologia-de-desarrollo",
+              "estado-del-proyecto",
+              "logs-estructurados",
+              "optimizar-rendimiento",
+              "investigacion-web",
+              "deuda-tecnica",
+              "lista-de-protegidos",
+              "auditoria-adversarial",
+              "leer-la-documentacion-oficial",
+              "prueba-de-regresion-contrafactual",
+              "detectar-tests-inestables",
+              "qa-bugs-y-triage",
+              "qa-plan-y-casos",
+              "revisar-alcance"
+            ]
+          }
+        },
+        {
+          "texto": "Juego",
+          "reglas": [
+            "codigo"
+          ],
+          "skills": [
+            "pruebas-y-qa"
+          ],
+          "extra": {
+            "skills": [
+              "desarrollo-guiado-por-pruebas",
+              "flujo-por-especificacion",
+              "metodologia-de-desarrollo",
+              "estado-del-proyecto",
+              "logs-estructurados",
+              "optimizar-rendimiento",
+              "investigacion-web",
+              "lista-de-protegidos",
+              "qa-plan-y-casos",
+              "qa-bugs-y-triage",
+              "revisar-alcance"
+            ]
+          }
+        },
+        {
+          "texto": "Libro, cómic o guion",
+          "reglas": [],
+          "skills": [
+            "organizar-docs",
+            "evitar-texto-de-ia"
+          ],
+          "extra": {
+            "skills": [
+              "lista-de-protegidos",
+              "guardia-de-documentacion",
+              "diagramas",
+              "plantillas-de-documentacion",
+              "revisar-alcance"
+            ]
+          }
+        },
+        {
+          "texto": "Investigación o informe",
+          "reglas": [
+            "investigacion"
+          ],
+          "skills": [
+            "investigacion-profunda",
+            "investigacion-web"
+          ],
+          "extra": {
+            "skills": [
+              "organizar-docs",
+              "guardia-de-documentacion",
+              "diagramas",
+              "evitar-texto-de-ia"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "madurez",
+      "pregunta": "¿En qué nivel está?",
+      "opciones": [
+        {
+          "texto": "Producto mínimo",
+          "reglas": [],
+          "skills": []
+        },
+        {
+          "texto": "Prueba de concepto",
+          "reglas": [],
+          "skills": []
+        },
+        {
+          "texto": "Producción",
+          "reglas": [],
+          "skills": [
+            "revision-tecnica",
+            "pruebas-y-qa"
+          ],
+          "extra": {
+            "skills": [
+              "deuda-tecnica",
+              "qa-exploratorio-y-simulador"
+            ]
+          }
+        }
+      ],
+      "anotar": "en las instrucciones del proyecto"
+    },
+    {
+      "id": "sesiones",
+      "pregunta": "¿Cómo trabajas con la IA?",
+      "opciones": [
+        {
+          "texto": "Cambio de sesión o de máquina a menudo",
+          "reglas": [
+            "varias-maquinas"
+          ],
+          "skills": [
+            "inicio-de-sesion",
+            "memoria-del-proyecto"
+          ]
+        },
+        {
+          "texto": "La misma sesión durante semanas o meses",
+          "reglas": [],
+          "skills": [
+            "inicio-de-sesion",
+            "memoria-del-proyecto",
+            "relevo-sin-perdidas"
+          ],
+          "extra": {
+            "skills": [
+              "instrucciones-por-capas-por-herramienta",
+              "gastar-menos-contexto"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "memoria",
+      "pregunta": "¿Guardar memoria dentro del proyecto?",
+      "opciones": [
+        {
+          "texto": "Sí, en .memory/",
+          "reglas": [
+            "memoria"
+          ],
+          "skills": [
+            "inicio-de-sesion",
+            "memoria-del-proyecto"
+          ]
+        },
+        {
+          "texto": "No, basta la de la herramienta",
+          "reglas": [],
+          "skills": []
+        }
+      ]
+    },
+    {
+      "id": "registro",
+      "pregunta": "¿Qué quieres que quede escrito?",
+      "opciones": [
+        {
+          "texto": "Documentación y registro de cambios",
+          "reglas": [
+            "documentar"
+          ],
+          "skills": [
+            "organizar-docs"
+          ],
+          "extra": {
+            "skills": [
+              "guardia-de-documentacion",
+              "diagramas",
+              "evitar-texto-de-ia",
+              "plantillas-de-documentacion",
+              "validar-markdown"
+            ]
+          }
+        },
+        {
+          "texto": "Además, mis palabras textuales en docs/humano/",
+          "reglas": [
+            "documentar",
+            "bitacora"
+          ],
+          "skills": [
+            "organizar-docs",
+            "bitacora-humana"
+          ],
+          "extra": {
+            "skills": [
+              "guardia-de-documentacion",
+              "diagramas",
+              "evitar-texto-de-ia",
+              "plantillas-de-documentacion",
+              "validar-markdown"
+            ]
+          }
+        },
+        {
+          "texto": "Lo mínimo",
+          "reglas": [],
+          "skills": []
+        }
+      ]
+    },
+    {
+      "id": "git",
+      "pregunta": "¿Qué hace la IA con git?",
+      "opciones": [
+        {
+          "texto": "Commit y push solo si el repositorio es privado",
+          "reglas": [
+            "cierre-y-commits"
+          ],
+          "skills": [
+            "cierre-de-ronda",
+            "seguridad-secretos"
+          ],
+          "extra": {
+            "skills": [
+              "anclar-gitignore",
+              "distinguir-repo-privado-y-publico",
+              "escribir-mensaje-de-commit"
+            ]
+          }
+        },
+        {
+          "texto": "Nada sin que yo lo pida",
+          "reglas": [
+            "commits-con-permiso"
+          ],
+          "skills": [
+            "cierre-de-ronda",
+            "seguridad-secretos"
+          ],
+          "extra": {
+            "skills": [
+              "anclar-gitignore",
+              "escribir-mensaje-de-commit"
+            ]
+          }
+        },
+        {
+          "texto": "No uso git",
+          "reglas": [],
+          "skills": []
+        }
+      ]
+    },
+    {
+      "id": "planes",
+      "pregunta": "¿Quieres plan con casillas en lo grande?",
+      "opciones": [
+        {
+          "texto": "Sí",
+          "reglas": [
+            "planes"
+          ],
+          "skills": [
+            "plan-con-casillas"
+          ],
+          "extra": {
+            "skills": [
+              "flujos-de-trabajo",
+              "retrospectiva",
+              "arbitrar-planes",
+              "revisar-alcance"
+            ]
+          }
+        },
+        {
+          "texto": "No",
+          "reglas": [],
+          "skills": []
+        }
+      ]
+    },
+    {
+      "id": "solo",
+      "pregunta": "¿Dejas a la IA trabajando sola?",
+      "opciones": [
+        {
+          "texto": "Sí, a veces horas",
+          "reglas": [],
+          "skills": [
+            "preparar-goal",
+            "crear-prompt-para-ia"
+          ],
+          "extra": {
+            "skills": [
+              "modo-autonomo-explicito",
+              "respetar-limite-de-uso",
+              "vigilar-agente",
+              "instrucciones-por-capas-por-herramienta",
+              "gastar-menos-contexto",
+              "relevo-sin-perdidas"
+            ]
+          }
+        },
+        {
+          "texto": "No, voy mirando",
+          "reglas": [],
+          "skills": []
+        }
+      ]
+    },
+    {
+      "id": "subagentes",
+      "pregunta": "¿Usar ayudantes (subagentes)?",
+      "opciones": [
+        {
+          "texto": "Sí",
+          "reglas": [
+            "subagentes"
+          ],
+          "skills": [
+            "delegar-a-subagentes"
+          ],
+          "extra": {
+            "skills": [
+              "segunda-opinion",
+              "patrones-de-orquestacion"
+            ],
+            "ayudantes": [
+              "analisis",
+              "arquitecto",
+              "depuracion",
+              "docs-maintainer",
+              "experimentos",
+              "generacion",
+              "optimizador",
+              "planificador",
+              "revisor"
+            ]
+          },
+          "ayudantes": [
+            "auditoria",
+            "correccion",
+            "investigador"
+          ]
+        },
+        {
+          "texto": "No",
+          "reglas": [],
+          "skills": []
+        }
+      ]
+    },
+    {
+      "id": "qa",
+      "pregunta": "¿Quieres QA hecho aparte, por otro agente?",
+      "opciones": [
+        {
+          "texto": "No",
+          "reglas": [],
+          "skills": []
+        },
+        {
+          "texto": "Sí",
+          "reglas": [
+            "qa"
+          ],
+          "skills": [
+            "pruebas-y-qa",
+            "qa-exploratorio-y-simulador"
+          ],
+          "extra": {
+            "skills": [
+              "auditoria-integral"
+            ],
+            "ayudantes": [
+              "qa-adversarial",
+              "qa-explorador",
+              "qa-regresion"
+            ]
+          },
+          "ayudantes": [
+            "qa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "datos",
+      "pregunta": "¿Hay un servidor o datos reales?",
+      "opciones": [
+        {
+          "texto": "No",
+          "reglas": [],
+          "skills": []
+        },
+        {
+          "texto": "Sí",
+          "reglas": [],
+          "skills": [
+            "datos-y-despliegue"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "piezas",
+      "pregunta": "¿Vas a crear tus propias skills y reglas?",
+      "opciones": [
+        {
+          "texto": "No",
+          "reglas": [],
+          "skills": []
+        },
+        {
+          "texto": "Sí",
+          "reglas": [
+            "piezas-propias"
+          ],
+          "skills": [
+            "crear-skill",
+            "crear-regla-universal",
+            "crear-agente-universal"
+          ],
+          "extra": {
+            "skills": [
+              "revisar-skill",
+              "detectar-piezas-repetidas",
+              "mapa-de-areas",
+              "crear-pieza-del-proyecto"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "herramientas",
+      "pregunta": "¿Configuras hooks o agentes de la herramienta?",
+      "opciones": [
+        {
+          "texto": "No",
+          "reglas": [],
+          "skills": []
+        },
+        {
+          "texto": "Sí",
+          "reglas": [],
+          "skills": [
+            "configurar-hooks-y-permisos-por-herramienta"
+          ],
+          "extra": {
+            "skills": [
+              "crear-agente-universal",
+              "instrucciones-por-capas-por-herramienta",
+              "evals-de-agentes",
+              "escribir-agentes-por-herramienta"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "agentes",
+      "pregunta": "¿El proyecto programa un agente de IA o le da herramientas?",
+      "opciones": [
+        {
+          "texto": "No",
+          "reglas": [],
+          "skills": []
+        },
+        {
+          "texto": "Sí",
+          "reglas": [],
+          "skills": [
+            "agente-con-frenos",
+            "herramientas-para-la-ia",
+            "evals-de-agentes"
+          ],
+          "extra": {
+            "skills": [
+              "memoria-con-vigencia",
+              "frente-a-inyeccion",
+              "diagnosticar-ejecuciones",
+              "instrucciones-por-capas-por-herramienta",
+              "gastar-menos-contexto",
+              "relevo-sin-perdidas"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "amplitud",
+      "pregunta": "¿Cuántas piezas?",
+      "opciones": [
+        {
+          "texto": "Lo esencial",
+          "reglas": [],
+          "skills": []
+        },
+        {
+          "texto": "Todo lo relacionado con tus respuestas",
+          "reglas": [],
+          "skills": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "hlry",
+  "version": "0.26.2",
+  "description": "Panel del sistema hlry y skill para preparar planes que el supervisor puede comprobar",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "hlry"
+  }
+}

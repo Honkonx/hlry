@@ -1,0 +1,56 @@
+{
+  "software": {
+    "nombre": "programa o sistema",
+    "senales": ["api", "app", "programa", "sistema", "script", "backend", "librería", "cli", "función", "base de datos"],
+    "extensiones": ["ts", "js", "py", "go", "rs", "java", "cs", "cpp", "c", "kt", "swift", "php", "rb"],
+    "preguntas": ["¿En qué lenguaje o sobre qué código existente se hace?", "¿Cómo sabrás que funciona: qué debe pasar al usarlo?"],
+    "capas": [["diseno", "Diseño", ["contratos", "datos"]], ["logica", "Lógica", ["reglas", "errores"]], ["interfaz", "Interfaz", ["uso"]], ["calidad", "Calidad", ["pruebas", "documentacion"]]],
+    "comprobar": "Pruebas ejecutables (node --test, pytest, el compilador, el linter del proyecto). La prueba se escribe antes y se protege.",
+    "reglas": ["Primero la prueba que falla, después el código.", "Sin dependencias nuevas que el usuario no haya aceptado."]
+  },
+  "web": {
+    "nombre": "sitio o aplicación web",
+    "senales": ["web", "página", "sitio", "landing", "tienda", "frontend", "panel"],
+    "extensiones": ["html", "css", "tsx", "jsx", "vue", "svelte", "astro"],
+    "preguntas": ["¿Quién la usa y qué tiene que poder hacer?", "¿Hay marca, diseño o framework que respetar?"],
+    "capas": [["diseno", "Diseño", ["estructura", "estilo"]], ["interfaz", "Interfaz", ["pantallas", "estados"]], ["datos", "Datos", ["api"]], ["calidad", "Calidad", ["pruebas", "accesibilidad"]]],
+    "comprobar": "Construcción sin errores, pruebas de la lógica y del HTML generado.",
+    "reglas": ["Cada pantalla contempla vacío, cargando y error.", "Lo visual lo juzga el usuario: déjalo anotado como pendiente."]
+  },
+  "juego": {
+    "nombre": "videojuego",
+    "senales": ["juego", "nivel", "jugador", "enemigo", "godot", "unity", "mecánica", "arcade"],
+    "extensiones": ["gd", "tscn", "unity", "prefab", "uasset"],
+    "preguntas": ["¿Qué motor y qué género?", "¿Qué hace el jugador en el primer minuto?", "¿Qué contenido (historia, personajes, equilibrio) ya está decidido?"],
+    "capas": [["diseno", "Diseño de juego", ["mecanicas", "niveles"]], ["contenido", "Contenido", ["historia", "arte"]], ["codigo", "Código", ["sistemas", "interfaz"]], ["calidad", "Calidad", ["pruebas"]]],
+    "comprobar": "Pruebas de las reglas del juego y arranque sin errores; el contenido con hlry texto. La diversión la juzga el usuario.",
+    "reglas": ["El contenido creativo ya definido no se cambia: se propone.", "Personajes, arte, niveles y nombres propios, no copiados de otros juegos."]
+  },
+  "libro": {
+    "nombre": "libro, historia o guion",
+    "senales": ["libro", "historia", "novela", "cuento", "capítulo", "personaje", "guion", "cómic", "relato", "poema"],
+    "extensiones": ["md", "txt", "docx", "odt", "fountain"],
+    "preguntas": ["¿Género, público y tono?", "¿Cuántos capítulos y de qué largo?", "¿Qué personajes, mundo o final ya están decididos y no se tocan?", "¿Idioma y punto de vista narrativo?"],
+    "capas": [["mundo", "Mundo", ["personajes", "lugares"]], ["trama", "Trama", ["arcos", "escaleta"]], ["texto", "Texto", ["capitulos"]], ["revision", "Revisión", ["coherencia", "estilo"]]],
+    "comprobar": "hlry texto <archivo> con --min-palabras, --max-palabras, --seccion, --contiene y --no-contiene. La calidad narrativa no la mide un programa: pide \"revision\": true y deja el juicio al autor.",
+    "reglas": ["El autor es el usuario: lo ya definido no se reescribe, se propone.", "Antes de escribir un capítulo, relee la ficha de personajes y la escaleta.", "Personajes y mundos propios."]
+  },
+  "investigacion": {
+    "nombre": "investigación o informe",
+    "senales": ["investiga", "investigación", "informe", "comparar", "análisis", "estudio", "tesis", "fuentes"],
+    "extensiones": ["pdf", "bib", "csv", "xlsx"],
+    "preguntas": ["¿Qué pregunta tiene que responder?", "¿Qué fuentes valen y hasta qué fecha?", "¿Quién lo va a leer y qué decidirá con ello?"],
+    "capas": [["pregunta", "Pregunta", ["alcance"]], ["fuentes", "Fuentes", ["busqueda", "lectura"]], ["analisis", "Análisis", ["comparacion"]], ["entrega", "Entrega", ["informe"]]],
+    "comprobar": "hlry texto con secciones obligatorias y la presencia de enlaces a las fuentes.",
+    "reglas": ["Cada afirmación con su fuente; lo no comprobado se rotula.", "No inventes citas, datos ni enlaces."]
+  },
+  "documentos": {
+    "nombre": "documentación o contenido",
+    "senales": ["documentación", "manual", "guía", "curso", "apuntes", "web de ayuda", "contenido"],
+    "extensiones": ["md", "rst", "adoc"],
+    "preguntas": ["¿Para quién y qué debe saber hacer al terminar de leer?", "¿Qué apartados son obligatorios?"],
+    "capas": [["estructura", "Estructura", ["indice"]], ["contenido", "Contenido", ["apartados"]], ["revision", "Revisión", ["enlaces", "estilo"]]],
+    "comprobar": "hlry texto con secciones y palabras; validación de enlaces.",
+    "reglas": ["Documenta lo que existe, comprobado contra la fuente."]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "hlry",
+  "description": "Panel del sistema hlry y skill para preparar planes que el supervisor puede comprobar",
+  "owner": {
+    "name": "hlry"
+  },
+  "plugins": [
+    {
+      "name": "hlry",
+      "source": "./",
+      "description": "Panel del sistema hlry y skill para preparar planes que el supervisor puede comprobar"
+    }
+  ]
+}
